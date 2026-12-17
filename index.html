@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nanny of the Maroons Songbook · Cast and Creatives</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed: a private listening room for a new piece of theatre
+   IDEA a lyric book carried up the Snake Path: four songs as stations on the climb into the Blue Mountains
+   PICTURE layered Blue Mountain ridges at dusk, a sun rising behind them, the path winding up
+   COLOUR mountain night green ground, ridge blues, sun gold accent, fire red for the burning
+   TYPE Fraunces display + Work Sans text
+   LAYOUT laptop: mountain picture full width under the title; songs as a single column of stations. Phone: title, picture, songs */
+:root{color-scheme:light dark;--bg:light-dark(#f4efe4,#0c1f1a);--ink:light-dark(#10231d,#eef0e6);--soft:light-dark(#4b5c55,#a9b8ae);--panel:light-dark(#fffdf7,#12302a);--line:light-dark(#d9d0bd,#24473e);--gold:#e9a82b;--fire:#c4442b;--ridge1:#1f4a5c;--ridge2:#2b6a6e;--ridge3:#3f8a7a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#0c1f1a;color:#eef0e6;padding-bottom:0}
+.top .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 32px}
+.top h1{font-size:clamp(34px,5.2vw,52px)}
+.top p{margin:10px 0 0;color:#c9d4cb;max-width:34em}
+.top p.for{margin-top:8px;color:var(--gold);font-weight:600;font-size:15px;letter-spacing:.02em}
+.top .who{font-size:14px;color:#c9d4cb;text-align:right}
+.top .who b{display:block;color:var(--gold);font-weight:600;font-size:15px}
+.scene{display:block;width:100%;height:clamp(200px,30vw,340px);margin-top:28px}
+@keyframes rise{from{transform:translateY(30px)}to{transform:translateY(0)}}
+.sun{animation:rise 3s ease-out both}
+</style>
+<header class="band top">
+  <div class="wrap">
+    <div>
+      <h1>Nanny of the Maroons<br>Songbook</h1>
+      <p class="for">For the cast and creative team</p>
+      <p>Five songs from the third draft of Corah Fowles's score for the Belgrade Theatre production. For the cast and creative team only: these are working demo recordings.</p>
+    </div>
+    <div class="who"><b>Lyrics and vocal arrangements</b>Corah Fowles<br>Draft 3 · October 2026</div>
+  </div>
+  <svg class="scene" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1f1a"/><stop offset=".55" stop-color="#3a2a2a"/><stop offset="1" stop-color="#c4442b"/></linearGradient>
+      <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6c75a"/><stop offset="1" stop-color="#e9a82b" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="1200" height="340" fill="url(#sky)"/>
+    <g class="sun"><circle cx="760" cy="230" r="150" fill="url(#glow)" opacity=".55"/><circle cx="760" cy="232" r="62" fill="#f2b43a"/></g>
+    <path d="M0 230 C120 180 200 200 300 150 C380 110 450 170 540 150 C640 128 700 70 820 110 C920 140 1000 120 1080 150 C1140 170 1180 160 1200 165 V340 H0Z" fill="#3f8a7a" opacity=".55"/>
+    <path d="M0 270 C90 240 180 250 260 215 C340 180 420 220 500 205 C600 186 660 150 760 185 C860 220 940 190 1040 205 C1110 215 1160 205 1200 210 V340 H0Z" fill="#2b6a6e"/>
+    <path d="M0 300 C110 285 200 300 300 270 C400 240 470 280 560 268 C680 252 760 230 860 262 C960 292 1060 262 1200 272 V340 H0Z" fill="#1f4a5c"/>
+    <path d="M0 340 V318 C160 306 300 322 420 300 C560 276 640 312 760 300 C900 286 1040 312 1200 300 V340Z" fill="#0c1f1a"/>
+    <path d="M250 340 C300 320 340 318 390 300 C450 280 470 262 540 250 C600 240 640 222 700 212" fill="none" stroke="#e9a82b" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity=".9"/>
+  </svg>
+</header>
+
+<style>
+.songs{background:var(--bg)}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.song{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 20px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px clamp(16px,3vw,28px)}
+.num{grid-row:span 3;font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(40px,6vw,56px);line-height:1;color:var(--gold);width:1.3em}
+.song h2{font-size:clamp(24px,3vw,32px)}
+.meta{margin:2px 0 0;color:var(--soft);font-size:15px}
+.meta span{white-space:nowrap}
+.desc{margin:8px 0 0;max-width:62ch}
+.player{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;grid-column:2;display:flex;align-items:center;gap:14px;margin-top:14px;flex-wrap:wrap}
+.play{flex:none;width:52px;height:52px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);cursor:pointer;display:grid;place-items:center}
+.play:hover{background:var(--fire);color:#fff}
+.play:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.play[disabled]{opacity:.35;cursor:not-allowed;background:var(--ink)}
+.play svg{width:20px;height:20px;fill:currentColor}
+.track{flex:1 1 200px;display:flex;align-items:center;gap:12px}
+.bar{position:relative;flex:1;height:44px;cursor:pointer;touch-action:none}
+.bar::before{content:"";position:absolute;left:0;right:0;top:20px;height:4px;border-radius:2px;background:var(--line)}
+.fill{position:absolute;left:0;top:20px;height:4px;border-radius:2px;background:var(--fire);width:0}
+.knob{position:absolute;top:15px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--fire);left:0}
+.bar:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+.time{font-variant-numeric:tabular-nums;font-size:14px;color:var(--soft);white-space:nowrap}
+.note{font-size:14px;color:var(--soft);margin:0}
+.lyr-btn{grid-column:2;justify-self:start;margin-top:10px;min-height:44px;padding:0 18px;border-radius:22px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px "Work Sans",system-ui,sans-serif;cursor:pointer}
+.lyr-btn:hover{border-color:var(--gold)}
+.lyr-btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.lyrics{grid-column:2;margin-top:14px;max-height:460px;overflow-y:auto;padding:18px 20px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.lyrics[hidden]{display:none}
+.lyrics .who{font-size:13px;font-weight:600;color:var(--fire);margin:18px 0 4px}
+.lyrics .who:first-child{margin-top:0}
+.lyrics .sd{font-style:italic;color:var(--soft);font-size:15px;margin:16px 0;max-width:62ch}
+.lyrics .st{margin:0 0 14px}
+.lyrics .st p{margin:0}
+.song.playing{border-color:var(--gold)}
+@media(max-width:600px){.lyr-btn,.lyrics{grid-column:1}}
+@media(max-width:600px){.song{grid-template-columns:minmax(0,1fr)}.num{grid-row:auto;font-size:36px}.player{grid-column:1}}
+</style>
+<main class="band songs">
+  <div class="wrap">
+    <ol class="list" id="list"></ol>
+  </div>
+</main>
+
+<style>
+.foot{background:#0c1f1a;color:#c9d4cb;font-size:14px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+.foot b{color:#eef0e6;font-weight:600}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div><b>Nanny of the Maroons</b> · A Belgrade Theatre Coventry production, written by Corey Campbell and Lucia Haynes</div>
+    <div>Confidential draft recordings. Please do not download, copy or share.</div>
+  </div>
+</footer>
+
+<script>
+{
+/* No closing date for the cast and creatives site */
+const CLOSE=Infinity;
+const closed=Date.now()>CLOSE;
+const songs=[
+  {n:1,t:'One Woman',who:'Nanny and the Circle of Three',where:'Opens the play',spec:'130 bpm · 12/8 · G',file:'audio/01-one-woman.dat',
+   d:'In the grip of famine, Nanny calls on the ancestors to open the skies and send rain, then rises as the leader who will take her people’s freedom with her own hands.'},
+  {n:3,t:'Seven Signs',who:'Nanny, Kishee and the ensemble',where:'Act One, Nanny Town',spec:'A counting song in Twi',file:'audio/03-seven-signs.dat',
+   d:'Nanny teaches Kishee the seven signs, the secret route from the mountain to the mainland. Kishee’s heart keeps wandering to love; Nanny keeps her on the path.'},
+  {n:4,t:'Hum In The Air',who:'Sekesu and the enslaved people',where:'Act Two, the plantation',spec:'80 bpm · 4/4 · A♭',file:'audio/04-hum-in-the-air.dat',
+   d:'On the plantation, Sekesu holds her people as they bring her their suffering, and reaches across the island for her sister until she finally connects.'},
+  {n:5,t:'All Paths Lead To Accompong',who:'Nanny',where:'Close of Act Three',spec:'55 bpm · 3/4 · E♭',file:'audio/05-all-paths-lead-to-accompong.dat',
+   d:'Nanny Town burns. Nanny grieves Kishee and Efra, turns her fury on the gods who did not warn her, and sets out on the road to Accompong.'},
+  {n:6,t:'Accompong’s Nnwonkoro',who:'The Council Women, Tahiris and Nanny',where:'Opens Act Four',spec:'Free introduction, then 112 bpm',file:'audio/06-accompongs-nnwonkoro.dat',
+   d:'A traditional Akan women’s song of play and story at Accompong. The Council Women and Tahiris each take a verse, and wait for Nanny to sing hers.'}
+];
+const L={
+1:`@Nanny
+Toturobonsu,
+Toturobonsu,
+Toturobonsu ay aba,
+Toturobonsu ay aba,
+(Yesre wo tie yen),
+
+Bue mununkum no,
+(Nsou, Nsou),
+Bue mununkum no,
+Bue mununkum no, (Nsou Nyame)
+Bue mununkum no,
+(Nsou, Nsou),
+Bue mununkum no,
+Bue mununkum no, (Nsou Nyame)
+
+Have you turned your face away from me?,
+Did you close your ears from my cry?,
+Nyame. (Open up the skies),
+
+Were the ritual’s not strong enough?,
+Did the blood I spill not warm your heart?,
+Nyame. (Open up the skies),
+
+I have prayed,
+(Bue mununkum no),
+Over and over again,
+(Bue mununkum no)
+For rainfall to come to our land,
+(Bue mununkum no),
+And I will fight,
+(Bue mununkum no),
+Rest in the care of my hands,
+(Bue mununkum no),
+I will feed you,
+(Bue mununkum no),
+I will free you,
+(Bue mununkum no),
+I’ll be mother to this land,
+(Bue mununkum no),
+(Toturobonsu),
+(Nsou Nyame),
+~Nanny begins to convulse and spit, her connection with the ancestors is not pretty. Kishee moves forward to intervene but is abruptly stopped by Cudjo. Tahiris tries to manoeuvre Kishee.
+@Tahiris
+He is going to kill you -
+@Cudjo
+This is not your precious friend, nor my cherished sister, this is our Grandy. You will respect our ways or lose your life.
+@Kishee
+This is going to kill her -
+@Efra
+This famine is going to kill us all. Trust in Nanny, she knows what she is doing
+~Nanny goes down to one knee and is prayed up by the Circle of Three. Rising to her feet, Nanny sounds different, dominant, almost possessed. The Circle of Three now sing everything in brackets.
+@Nanny / Circle of Three
+Shhhhh,
+
+When it’s time to fight,
+Wait for the horn,
+Then (strike),
+Do as you see be like the tree covered in leaves,
+
+We did not choose this country,
+But we will take our freedom,
+Stole our hands to build your land,
+And forced our wombs to birth your kingdom,
+Bue munukum no,
+Open up the skies,
+Fighting for our freedom and we’re fighting for our lives,
+(Our problems),
+(Yesre wo tie yen),
+
+I’ll solve them,
+With my own hands, I’ll dig your graves,
+(Yesre wo tie yen),
+Then dig holes for seed as we pray for rain,
+(Yesre wo tie yen),
+I’ll free my people who are enslaved,
+(Yesre wo tie yen),
+And feast on spoils of the war we made,
+(Yesre wo tie yen),
+I’ll beat our ploughs into weapons of war,
+(Yesre wo tie yen),
+Then beat them back for harvest oh,
+(Yesre wo tie yen),
+(Strike at the sound of the horn),
+
+Skin as dark as the bark on a tree,
+We’re covered in leaves,
+Toturobonsu open the skies,
+Strike!`,
+3:`~Nanny hums the numbers one to seven in Twi.
+@Nanny
+Baako,
+Mmienu,
+Mmiɛnsa,
+ɛnan,
+Enum,
+Nsia,
+Nson,
+
+Brave warrior where you reside,
+Is not a place to stay and hide,
+Rest, grow strong, keep in your mind,
+Mountain to Mainlands seven signs,
+@Kishee
+Seven signs,
+@Nanny
+Baako,
+(One),
+Mmienu,
+(Two),
+Mmiɛnsa,
+(Three),
+ɛnan,
+(Four)
+Enum,
+(Five),
+Nsia,
+(Six),
+Nson,
+(Seven),
+
+Baako is?
+@Kishee
+One,
+@Nanny
+From snake path spiral downwards,
+To deeper routes below,
+You will see a great path,
+But walk along the stones,
+@Kishee
+Two,
+@Nanny
+Then there is a valley,
+With grass so green and long,
+@Kishee
+Should you hear a noise,
+Embrace the cover of his arms-
+@Nanny
+Three,
+(Three),
+If you remain silent,
+You will hear a stream,
+Where the fish flow downwards,
+@Kishee
+And hearts reflections meet,
+Look into the water,
+And in-between it’s waves,
+See him standing by you and let him-,
+@Nanny
+That’s the wrong way,
+@Kishee
+Four,
+@Nanny
+It’s flow is inviting,
+I will not take the bait,
+If I touch the water,
+I’ll be sinking past the waist,
+@Kishee
+Why?
+@Nanny
+Five,
+(Five),
+Walk by the water,
+Until its flow runs dry,
+Step into the stream beds,
+Tunnel to the other side,
+@Kishee
+Six,
+@Nanny
+Rise from the earth to,
+A clearing where the sky,
+Looks as endless as the sea,
+Where the clouds they hold our dreams,
+To the right enter the trees,
+@Kishee
+And-,
+@Nanny and Ensemble
+Nson,
+(Nson),
+
+Be one with the earth,
+Hear the whispers of the leaves,
+Guide you to the mainlands,
+First boundary,
+@Kishee
+Be honest with yourself,
+Hear the whispers of your heart,
+Guide you to a love that has no end and no start,
+@Nanny
+I feel the whispers,
+The winds push as a guide,
+I am my people’s compass,
+I do not have loves time,
+~Nanny expresses her emotions through ad-libs.
+@Kishee and Ensemble
+Brave warrior where you reside,
+Is not a place to stay and hide,
+Rest, grow strong, keep in your mind,
+@Nanny
+Mountain to Mainlands seven signs.`,
+4:`~Hums and groans of enslaved people fill the air like poisonous gas and remain hanging in the air. Sekesu is trying to contact Nanny spiritually; she stops herself to comfort her people in their groans.
+@Enslaved Person 1
+Any moment now,
+@Enslaved Person 2
+Any day,
+@Enslaved Person 3
+She’s coming,
+@Enslaved Person 1
+Any moment now,
+@Enslaved Person 2
+Everyday,
+@Enslaved Person 3
+We’re waiting,
+@Sekesu
+yɛyɛ baa-,
+yɛyɛ baa-,
+yɛyɛ-,
+yɛyɛ-,
+
+Look at me,
+Lift your eyes above your cries,
+Hold on to me,
+I am here to sooth your wounds,
+Your remedy,
+Bring your pain to me,
+Hear the hum in the air,
+Something is shifting
+~The groans continue. Sekesu’s people begin to bring her stories of the abuses they are suffering on the plantation. Time passes with each story; a clock ticks in the background.
+@Enslaved Person 3
+Any moment now,
+Any day,
+She’s coming,
+@Enslaved Person 1
+Whipped the flesh off my body fifty lashes on my back,
+@Enslaved Person 2
+Iron muzzle on my face,
+I have starved for five days,
+@Enslaved Person 3
+Told me that I didn’t listen so he chopped of my ear,
+@Enslaved Person 4
+I had to lift up my skirt,
+~The ensemble voice the words of the plantation owner.
+@Ensemble
+“Show us all,
+Your dirty, stinking-“
+@Sekesu
+Look at me,
+Lift you eyes above the pain,
+Hold on to me,
+I will carry you to safety,
+Rest in me,
+Don’t lose hope,
+Hear the hum of the air,
+Something is shifting,
+~Sekesu continues to try to contact Nanny spiritually. The intensity of her labouring increases; during her attempt she is interrupted with more reports of torture by the plantation owners.
+@Sekesu
+yɛyɛ-,/
+yɛyɛ-,/
+Baa-/,
+Ny-,/
+@Enslaved People
+/Any moment now,
+/Is she coming?
+/Left us suffering
+/Any moment now?
+/Sekesu,
+/ Is she?
+@Enslaved Person 1
+“Said negro whore then put it in me”,
+@Enslaved Person 2
+“Sold my baby as his livestock”,
+@Enslaved Person 3
+I tried to runaway,
+@Ensemble
+“You are British property, therefore you belong to the crown,
+Hold him down,
+“Derby Dose” in his mouth,
+Open up”,
+@Sekesu
+No-,
+
+Look,Look,
+Look at me,
+The tears you weep,
+Don’t worry I’ve been working,
+Keep your trust in me,
+You will be free,
+Hear the hum of the air,
+Something is shifting,
+
+yɛyɛ,
+yɛyɛ baako yɛyɛ
+Nyame,
+~Sekesu connects to Nanny.
+@Sekesu
+Sister,
+We’re ready to fight,
+We long for our freedom,
+No more waiting, my people dying,
+Come here and get us,
+~Nanny responds.`,
+5:`@Nanny
+From snakes path spiral downwards,
+downwards and downwards,
+I have lost it all,
+
+Blue mountain red with fire and blood,
+(Red)
+Keeper of the dead,
+Mother of none,
+All paths lead to accompong,
+
+Kishee my friend,
+Wayfinding warrior,
+Cut down by a darkness I invited in,
+My life you would defend,
+I couldn’t save you,
+
+Baako, by baako, by baako,
+Baako after Baako lives gone,
+In a flash up in flames,
+Burns the kingdom,
+In a flash up in flames,
+A flash up in flames,
+
+My Efra,
+Oh my Efra,
+My spirits partner My arghh,
+It wasn’t meant to be this way My love,
+I’ll find you,
+If not this life then the next or the next one,
+Sky show me his face!
+Do not turn away!,
+Do not turn away from me now!,
+I love you,
+
+Baako, by baako, by baako,
+Baako after Baako lives gone,
+In a flash up in flames,
+Burns the kingdom,
+In a flash up in flames,
+A flash up in flames,
+~Nanny begins her spiritual call, as in One Woman, to Nyami, and to Toturubonsu, the god of rain, in particular. There is no response. She is furious.
+@Nanny
+Nyami?!
+You have eyes but don’t see?,
+You have ears but don’t hear?,
+A mouth that you don’t use to speak to me,
+
+Is this what you called me for?,
+Without a cause
+
+Without a home,
+Mother to ash and bones,
+You could’ve stopped this
+You could’ve saved them,
+You could’ve warned me!,
+
+Baako, by baako, by baako,
+Baako after Baako lives gone,
+In a flash up in flames,
+Burns the kingdom,
+In a flash up in flames,
+A flash up in flames,
+
+(Brave warrior)
+That fiery orange sky,
+(Brave warrior)
+That has consumed my life,
+Reminds me natures order,
+After the night the sun must rise,
+
+Blue mountain red with fire and blood,
+Keeper of the dead,
+Mother of none,
+All paths lead to Accompong`,
+6:`~Traditional Nnwonkoro’s have no time signature until the lead vocalist finishes the introduction of the song.
+@Lead Council Woman
+Nea ɔyɛ adwuma no na ɔhome,
+We’re free from the day,
+Unwind council women,
+@Council Women
+Yɛabɛdi agorɔ,
+@Lead Council Woman
+Nea ɔyɛ adwuma no na ɔhome,
+The Moonlights bright let’s dance in its rays,
+~The song moves into tempo.
+@Council Women
+Yɛabɛdi agorɔ Yɛabɛsere,
+Yɛabɛdi agorɔ /Yɛabɛsere,
+@Lead Council Woman
+/We’ve come to play,
+@Council Women
+Yɛabɛsere,
+@Lead Council Woman
+We’ve come to play,
+Nanny do you want to begin?
+@Nanny
+The next one,
+@Council Woman 1
+I will go first,
+
+A woman is a flower in the garden,
+Her husband is the fence,
+(She protected on all sides),
+And him the lands defence.
+Serves her husband,
+Grows the womb,
+Feeds the land and rears the fruit,
+In her there is high value,
+In him there is aptitude.
+@Council Women
+“Ɔbaa yɛ turo mu nhwiren, ne kunu yɛ ne ho ban".
+@Lead Council Woman
+We’ve come to play,
+@Council Women
+Yɛabɛsere,
+@Lead Council Woman
+Nanny my sister your turn,
+@Nanny
+The next one,
+@Lead Council Woman
+A woman the banana tree,
+a man like a cornstalk,
+She multiplies quickly,
+The communities heart,
+Protects the young and old when the abeng rings out its call,
+Shouts down the evil spirits when the men go out to war,
+(She) purifies the land,
+(She) protects it from attacks,
+(She) keeps the garden safe, the fence in place and she in tact,
+@Council Women
+“ɔbaa yɛ kwadu dua ɛna ɔbarima yɛ aburo dua”
+“ɔbaa yɛ kwadu dua ɛna ɔbarima yɛ aburo dua”,
+“dua”
+~The Lead Council Woman encourages Nanny to sing in the Nnwonkoro.
+@Lead Council Woman
+Nanny?
+@Nanny
+I have said the next one-
+@Tahiris
+I would like to share a story,
+
+The winds told us of a woman,
+Who would be birthed by the oceans,
+It’s whispers gave us the directions,
+We found her,
+She was strong and she was fearless,
+My Grandfather our Chief asked of her name,
+The peaks of the mountains held her gaze,
+He said to survive you’ll need to learn the land,
+We’ll teach you,
+Then He asked for her name again,
+@Nanny
+“Nanny”
+@Tahiris
+We’ll show you to thrive in wood and water/
+@Nanny
+/Wood and water
+@Lead Council Woman
+Thrive in wood and water,
+@Council Women
+Thrive in wood and water,
+Thrive in wood and water,
+Thrive in wood and water,
+@Tahiris
+We’ve come to play,
+@Council Women
+Yɛabɛsere,
+@Lead Council Woman
+Are you ready Nanny?
+@Nanny
+I am ready
+~As Nanny takes in air to begin her song, Cudjoe enters, which causes the song to end abruptly.`
+};
+const icon={play:'<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>',pause:'<svg viewBox="0 0 24 24"><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>{if(!isFinite(s))return'0:00';s=Math.floor(s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+/* Lyric markup: "@Name" = who sings, "~text" = stage direction, blank line = new verse */
+const lyr=src=>{let h='',st=[];const flush=()=>{if(st.length)h+='<div class="st">'+st.map(l=>'<p>'+esc(l)+'</p>').join('')+'</div>';st=[]};
+  src.trim().split('\n').forEach(raw=>{const l=raw.trim();if(!l){flush();return}
+    if(l[0]==='@'){flush();h+='<p class="who">'+esc(l.slice(1))+'</p>'}else if(l[0]==='~'){flush();h+='<p class="sd">'+esc(l.slice(1))+'</p>'}else st.push(l)});
+  flush();return h};
+const list=document.getElementById('list');
+list.innerHTML=closed?'<li class="song"><div class="num">·</div><h2>This listening period has ended</h2><p class="desc">Thank you for listening. Please contact the Belgrade Theatre if you need access again.</p></li>':songs.map((s,i)=>`<li class="song" id="song-${s.n}">
+  <div class="num">${s.n}</div>
+  <h2>${esc(s.t)}</h2>
+  <p class="meta"><span>${esc(s.who)}</span> · <span>${esc(s.where)}</span> · <span>${esc(s.spec)}</span></p>
+  <p class="desc">${esc(s.d)}</p>
+  <div class="player" data-i="${i}">
+    <button class="play" type="button" id="play-${s.n}" aria-label="Play ${esc(s.t)}">${icon.play}</button>
+    <div class="track"><div class="bar" role="slider" tabindex="0" aria-label="Position in ${esc(s.t)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:00 / 0:00</span></div>
+    <p class="note" hidden>Recording to be added.</p>
+  </div>
+  <button class="lyr-btn" type="button" id="lyr-btn-${s.n}" aria-expanded="false" aria-controls="lyr-${s.n}">Show lyrics</button>
+  <div class="lyrics" id="lyr-${s.n}" hidden>${lyr(L[s.n])}</div>
+</li>`).join('');
+/* No download route on the page: custom player only (no native audio controls or menus), no file links, right-click and long-press menus off */
+document.addEventListener('contextmenu',e=>e.preventDefault());
+document.addEventListener('dragstart',e=>e.preventDefault());
+/* Tracks are stored scrambled so the files can't be played if downloaded directly; they are unscrambled in the listener's browser */
+const KEY=new Uint8Array([224,168,31,179,43,155,152,104,134,252,155,23,203,181,182,60,67,240,32,185,225,74,98,131,237,193,32,69,6,30,107,23]);
+const loadTrack=(a,url)=>{fetch(url).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(buf=>{const b=new Uint8Array(buf);for(let i=0;i<b.length;i++)b[i]^=KEY[i&31];a.src=URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}))}).catch(()=>a.dispatchEvent(new Event('error')))};
+let current=null;
+const players=[...document.querySelectorAll(closed?'.none':'.player')].map(el=>{
+  const s=songs[+el.dataset.i];
+  const a=new Audio();a.preload='metadata';loadTrack(a,s.file);
+  const card=el.closest('.song'),lb=card.querySelector('.lyr-btn'),lp=card.querySelector('.lyrics');
+  const showLyrics=on=>{lp.hidden=!on;lb.setAttribute('aria-expanded',on);lb.textContent=on?'Hide lyrics':'Show lyrics'};
+  lb.addEventListener('click',()=>showLyrics(lp.hidden));
+  a.addEventListener('play',()=>{showLyrics(true);card.classList.add('playing')});
+  a.addEventListener('pause',()=>card.classList.remove('playing'));
+  const btn=el.querySelector('.play'),bar=el.querySelector('.bar'),fill=el.querySelector('.fill'),knob=el.querySelector('.knob'),time=el.querySelector('.time'),note=el.querySelector('.note');
+  const draw=()=>{const p=a.duration?a.currentTime/a.duration*100:0;fill.style.width=p+'%';knob.style.left=p+'%';bar.setAttribute('aria-valuenow',Math.round(p));time.textContent=fmt(a.currentTime)+' / '+fmt(a.duration)};
+  const setIcon=()=>{btn.innerHTML=a.paused?icon.play:icon.pause;btn.setAttribute('aria-label',(a.paused?'Play ':'Pause ')+s.t)};
+  a.addEventListener('loadedmetadata',draw);a.addEventListener('timeupdate',draw);
+  a.addEventListener('play',setIcon);a.addEventListener('pause',setIcon);a.addEventListener('ended',()=>{a.currentTime=0;draw();setIcon()});
+  a.addEventListener('error',()=>{btn.disabled=true;el.querySelector('.track').hidden=true;note.hidden=false});
+  btn.addEventListener('click',()=>{if(Date.now()>CLOSE){location.reload();return}if(a.paused){if(current&&current!==a)current.pause();current=a;a.play().catch(()=>{})}else a.pause()});
+  const seek=x=>{const r=bar.getBoundingClientRect();if(a.duration)a.currentTime=Math.min(Math.max((x-r.left)/r.width,0),1)*a.duration};
+  bar.addEventListener('pointerdown',e=>{bar.setPointerCapture(e.pointerId);seek(e.clientX)});
+  bar.addEventListener('pointermove',e=>{if(bar.hasPointerCapture(e.pointerId))seek(e.clientX)});
+  bar.addEventListener('keydown',e=>{if(!a.duration)return;if(e.key==='ArrowRight'){a.currentTime=Math.min(a.currentTime+5,a.duration);e.preventDefault()}if(e.key==='ArrowLeft'){a.currentTime=Math.max(a.currentTime-5,0);e.preventDefault()}});
+  return a;
+});
+}
+</script>
+</body>
+</html>
