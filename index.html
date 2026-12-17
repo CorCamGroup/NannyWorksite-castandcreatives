@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nanny of the Maroons Songbook · Cast and Creatives</title>
+<title>Nanny of the Maroons Worksite · Cast and Creatives</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -41,11 +41,10 @@ h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.02em;l
 <header class="band top">
   <div class="wrap">
     <div>
-      <h1>Nanny of the Maroons<br>Songbook</h1>
+      <h1>Nanny of the Maroons<br>Worksite</h1>
       <p class="for">For the cast and creative team</p>
-      <p>Five songs from the third draft of Corah Fowles's score for the Belgrade Theatre production. For the cast and creative team only: these are working demo recordings.</p>
+      <p>Working material for the Belgrade Theatre production: songs, maps, design and movement, gathered in one place as it develops. For the company only.</p>
     </div>
-    <div class="who"><b>Lyrics and vocal arrangements</b>Corah Fowles<br>Draft 3 · October 2026</div>
   </div>
   <svg class="scene" viewBox="0 0 1200 340" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <defs>
@@ -99,9 +98,53 @@ h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.02em;l
 @media(max-width:600px){.lyr-btn,.lyrics{grid-column:1}}
 @media(max-width:600px){.song{grid-template-columns:minmax(0,1fr)}.num{grid-row:auto;font-size:36px}.player{grid-column:1}}
 </style>
+<style>
+.tabs{position:sticky;top:0;z-index:5;background:#0c1f1a;border-top:1px solid #24473e;padding-inline:max(5vw,16px)}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:48px;padding:0 18px;border:0;border-bottom:3px solid transparent;background:transparent;color:#c9d4cb;font:500 15px "Work Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.tab:hover{color:#eef0e6}
+.tab[aria-selected=true]{color:#eef0e6;border-bottom-color:var(--gold);font-weight:600}
+.tab:focus-visible{outline:2px solid var(--gold);outline-offset:-4px}
+.panel[hidden]{display:none}
+.intro{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:8px 32px;margin-bottom:24px}
+.intro h2{font-size:clamp(28px,4vw,40px)}
+.intro p{margin:6px 0 0;color:var(--soft);max-width:40em}
+.intro .credit{font-size:14px;color:var(--soft);text-align:right}
+.intro .credit b{display:block;color:var(--fire);font-weight:600;font-size:15px}
+@media(max-width:600px){.intro .credit{text-align:left}}
+.soon{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:40px clamp(16px,3vw,28px);text-align:center;color:var(--soft)}
+.soon b{display:block;font-family:Fraunces,Georgia,serif;font-size:22px;color:var(--gold);margin-bottom:6px}
+</style>
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap" role="tablist">
+    <button class="tab" role="tab" id="tab-songs" aria-controls="songs" aria-selected="true">Songs</button>
+    <button class="tab" role="tab" id="tab-map" aria-controls="map" aria-selected="false" tabindex="-1">Map of Jamaica</button>
+    <button class="tab" role="tab" id="tab-set" aria-controls="set" aria-selected="false" tabindex="-1">Set Design</button>
+    <button class="tab" role="tab" id="tab-movement" aria-controls="movement" aria-selected="false" tabindex="-1">Movement</button>
+  </div>
+</nav>
 <main class="band songs">
   <div class="wrap">
-    <ol class="list" id="list"></ol>
+    <section class="panel" id="songs" role="tabpanel" aria-labelledby="tab-songs">
+      <div class="intro">
+        <div><h2>Songs</h2><p>Eleven songs from the third draft of Corah Fowles's score. These are working demo recordings.</p></div>
+        <div class="credit"><b>Lyrics and vocal arrangements</b>Corah Fowles<br>Draft 3 · October 2026</div>
+      </div>
+      <ol class="list" id="list"></ol>
+    </section>
+    <section class="panel" id="map" role="tabpanel" aria-labelledby="tab-map" hidden>
+      <div class="intro"><div><h2>Map of Jamaica</h2><p>Where the Maroons lived, and the routes between them.</p></div></div>
+      <div class="soon"><b>Coming soon</b>This section is being prepared.</div>
+    </section>
+    <section class="panel" id="set" role="tabpanel" aria-labelledby="tab-set" hidden>
+      <div class="intro"><div><h2>Set Design</h2><p>Images and drawings from the design team.</p></div></div>
+      <div class="soon"><b>Coming soon</b>This section is being prepared.</div>
+    </section>
+    <section class="panel" id="movement" role="tabpanel" aria-labelledby="tab-movement" hidden>
+      <div class="intro"><div><h2>Movement</h2><p>The movement map for the production.</p></div></div>
+      <div class="soon"><b>Coming soon</b>This section is being prepared.</div>
+    </section>
   </div>
 </main>
 
@@ -113,7 +156,7 @@ h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.02em;l
 <footer class="band foot">
   <div class="wrap">
     <div><b>Nanny of the Maroons</b> · A Belgrade Theatre Coventry production, written by Corey Campbell and Lucia Haynes</div>
-    <div>Confidential draft recordings. Please do not download, copy or share.</div>
+    <div>Confidential working material. Please do not download, copy or share.</div>
   </div>
 </footer>
 
@@ -125,6 +168,8 @@ const closed=Date.now()>CLOSE;
 const songs=[
   {n:1,t:'One Woman',who:'Nanny and the Circle of Three',where:'Opens the play',spec:'130 bpm · 12/8 · G',file:'audio/01-one-woman.dat',
    d:'In the grip of famine, Nanny calls on the ancestors to open the skies and send rain, then rises as the leader who will take her people’s freedom with her own hands.'},
+  {n:2,t:'Sun’s Rising',who:'Sekesu, Scipio, the Boy and the enslaved people',where:'Act One, the plantation',spec:'Free time · B♭',file:'audio/02-suns-rising.dat',
+   d:'At nightfall on the plantation, a woman sings the sun down beside a man whose breath is failing. Sekesu braids a map into her hair, a boy runs in with news that Nanny has been seen at the docks, and the song comes back on full voice, in defiance.'},
   {n:3,t:'Seven Signs',who:'Nanny, Kishee and the ensemble',where:'Act One, Nanny Town',spec:'A counting song in Twi',file:'audio/03-seven-signs.dat',
    d:'Nanny teaches Kishee the seven signs, the secret route from the mountain to the mainland. Kishee’s heart keeps wandering to love; Nanny keeps her on the path.'},
   {n:4,t:'Hum In The Air',who:'Sekesu and the enslaved people',where:'Act Two, the plantation',spec:'80 bpm · 4/4 · A♭',file:'audio/04-hum-in-the-air.dat',
@@ -132,7 +177,17 @@ const songs=[
   {n:5,t:'All Paths Lead To Accompong',who:'Nanny',where:'Close of Act Three',spec:'55 bpm · 3/4 · E♭',file:'audio/05-all-paths-lead-to-accompong.dat',
    d:'Nanny Town burns. Nanny grieves Kishee and Efra, turns her fury on the gods who did not warn her, and sets out on the road to Accompong.'},
   {n:6,t:'Accompong’s Nnwonkoro',who:'The Council Women, Tahiris and Nanny',where:'Opens Act Four',spec:'Free introduction, then 112 bpm',file:'audio/06-accompongs-nnwonkoro.dat',
-   d:'A traditional Akan women’s song of play and story at Accompong. The Council Women and Tahiris each take a verse, and wait for Nanny to sing hers.'}
+   d:'A traditional Akan women’s song of play and story at Accompong. The Council Women and Tahiris each take a verse, and wait for Nanny to sing hers.'},
+  {n:7,t:'Asafo (Cupid’s Bow)',who:'Cupid and the ensemble',where:'Close of Act Four',spec:'60 bpm · 4/4 · G♭',file:'audio/07-asafo-cupids-bow.dat',
+   d:'An Asafo, the Akan warriors’ song sung before and during battle. Cupid calls and the company answer, driving Cudjoe on before and through his fight with Scipio.'},
+  {n:8,t:'Cudjoe’s Lament',who:'Cudjo',where:'Act Five',spec:'Free time · C · sung in Twi',file:'audio/08-cudjoes-lament.dat',
+   d:'Cudjo counts the cost of his surrender: a chief who saved his people by turning on his own kin, and the generations who will pay for what he decided.'},
+  {n:9,t:'The Shadows Lament',who:'The shadows',where:'Act Five',spec:'91 bpm · 4/4 · C · no lyrics',file:'audio/09-the-shadows-lament.dat',
+   d:'A wordless lament under the shadows’ raids, as they move through the plantations in Nanny’s name and her name returns to the soldiers’ lips.'},
+  {n:10,t:'Nanny’s Nnwonkoro',who:'Nanny, the Council Women and Kishee',where:'Act Five, the final scene',spec:'Free introduction, then 112 bpm',file:'audio/10-nannys-nnwonkoro.dat',
+   d:'The Nnwonkoro returns, and this time Nanny leads it. She blesses the people she loves one by one, Efra, Sekesu, Cupid and Tahiris, until Kishee appears and the song stops.'},
+  {n:11,t:'The Wall Of The Lost',who:'Cupid and the ensemble',where:'Act Five, the final scene',spec:'90 bpm · 4/4 · C',file:'audio/11-the-wall-of-the-lost.dat',
+   d:'Cupid leads the company’s lament at the wall of the lost, where the Maroons hang what is left of their dead.'}
 ];
 const L={
 1:`@Nanny
@@ -224,6 +279,197 @@ Skin as dark as the bark on a tree,
 We’re covered in leaves,
 Toturobonsu open the skies,
 Strike!`,
+2:`~Sung loosely, with no set tempo or time signature.
+@Person 1
+Setting sun why do you leave me?
+Skies of red and orange tease me,
+I’m with you as you go,
+In darkness left alone,
+@Singer 1
+You find the strength to sing?
+@Singer 2
+Whilst I still have breath
+@Singer 1
+Hmm, if you have breath spare please share, I fear mine is fading
+~Sekesu places a hand on his lungs and then over his heart.
+@Sekesu
+no signs of life and yet...
+@Singer 1
+grace abounds, the Gods see it fit that I stay a little while longer
+@Singer 2
+and for that I sing
+~She continues singing. He joins her.
+@Singer 1 & Singer 2
+You will rise again,
+You will rise again,
+Through eyes of tears you reappear,
+Come join me my old friend,
+
+You will rise so bright,
+Those red and orange skies,
+Remind’s me nature’s order,
+After night the sun will rise.
+@Sekesu
+All done.
+@Singer 2
+Bless you sister
+@Sekesu
+Can you read it
+~Singer 2 runs her hands carefully and gently backwards through her hair.
+@Scipio
+Read what?
+@Singer 2
+Mostly
+@Sekesu
+Try again.
+~This time Sekesu helps her finger placement.
+@Singer 2
+Yes I have it. I understand.
+@Scipio
+What is it?
+@Singer 2
+It’s a map
+@Sekesu
+It’s not for you to worry about
+@Scipio
+A map for what?
+@Sekesu
+If the information was for you to know, I would not have worked my fingers to their limits
+@Scipio
+Do we keep secrets now
+@Sekesu
+Your ego mistakes protection for secrecy.
+This fragility does not suit you my love
+~They share a kiss. A Boy rushes in, loud and out of breath.
+@Boy
+Is Sekesu here?
+@Singer 1
+Have you no sense
+@Boy
+Is she here?
+@Singer 1
+Be quiet
+@Boy
+I must speak with her
+@Singer 1
+You are going to get us all punished
+@Boy
+It will be worth it when you hear what I have to say
+~Boy rushes past Singer 1.
+@Boy
+Yankipong bless you
+@Sekesu
+Blessings be upon you. You need to leave
+@Boy
+I saw her
+@Sekesu
+I have told you before
+@Boy
+Yes, but -
+@Sekesu
+You cannot be here. Darkness has fallen, go back to your plantation
+@Boy
+Hear me please
+@Sekesu
+Hear you nuttink, you will get us all killed
+@Singer 1
+EHE, as I said
+@Boy
+Death is already with you, sir
+~They rush the boy for his lack of manners.
+@Boy
+I saw Nanny ... I tink I saw her.
+@Sekesu
+You think?
+@Boy
+I know
+@Sekesu
+Where did you see her
+@Boy
+At the dock
+@Sekesu
+When
+@Boy
+Only moments ago.
+@Sekesu
+what have I told you about movement after dark? Is your back not stretched enough?
+@Boy
+I heard the ship’s whistle so I went to check it out
+@Singer 1
+careless boy
+@Boy
+In the hope I would find food. I would have shared it out
+@Scipio
+And what do you think would have happened when they found out we stole from them?
+@Boy
+I don’t know, but please/
+@Scipio
+they would have chopped off the right hands of every boy child on this land
+@Boy
+I am sorry. I wasn’t thinking... We have a woman on our patch that can no longer breastfeed. We fear that if her child gets any weaker it will not have strength to suck. How can we stand by and do nothing.
+~Beat.
+@Sekesu
+Speak
+@Boy
+It was them, the mountain people. An Indian too... They crawled up the ship with no concern for the earth’s pull. It must be her. That had to be Nanny. They unloaded barrels and disappeared into the night. I stood amazed, marvelling, forgetting for a moment that our time and space needs permission. Dogs barked. I ran ran ran. Sekesu, I saw your sister Nanny.
+@Singer 1
+Did anybody see you runnin here?
+@Boy
+They are coming right? Your people in the mountain are coming to free us.
+@Singer 2
+It is a sign
+@Singer 1
+Is it?
+@Scipio
+They made it to the docks?
+@Boy
+5 of them
+@Scipio
+They are showing us their power
+@Singer 2
+So we must respond
+@Boy
+I will go to every plantation if I have to
+@Singer 1
+No
+@Boy
+If you tell me to, I will do it
+@Scipio
+Do it
+@Singer 1
+Sekesu!
+@Boy
+I was born into slavery. Into submission. The ways of my people have been like false rhymes told to pass time but having no meaning. Until today. It’s got to mean something
+@Sekesu
+It does! It will. Get ready. Tell only the plantations on this side of the island. Let them spread the word through defiance.
+@Boy
+What should I say?
+@Sekesu
+tell them what you saw. Tell them I sent you
+@Scipio
+tell them we have a plan. Sekesu will send me ahead to fight for our liberation with her sister and brothers. She will stay and make sure we get as many people out as we can. Right Sekesu?
+@Sekesu
+tell them we have a plan
+~Boy rushes to the exit but is stopped by Singer 2. The song continues: Singer 2 sings, this time on-voice and in defiance.
+@Person 2
+I’m with you as you go,
+In darkness
+@All
+Not alone,
+
+We will rise again,
+We will rise again,
+Through eyes of tears we reappear,
+Come join us our old friends,
+
+We will rise so bright,
+Those red and orange skies,
+Remind’s us nature’s order,
+After night the sun will rise.
+
+And rise,
+And rise,
+After night the sun will rise.`,
 3:`~Nanny hums the numbers one to seven in Twi.
 @Nanny
 Baako,
@@ -608,7 +854,202 @@ Yɛabɛsere,
 Are you ready Nanny?
 @Nanny
 I am ready
-~As Nanny takes in air to begin her song, Cudjoe enters, which causes the song to end abruptly.`
+~As Nanny takes in air to begin her song, Cudjoe enters, which causes the song to end abruptly.`,
+7:`~Traditional Asafo songs can be used to uplift and encourage warriors before they go out to battle and during battles. This Asafo song is encouraging Cudjoe before and during his fight with Scipio.
+@Cupid
+Yɛaba,
+Yɛaba,
+Yɛaba,
+Yɛaba,
+Yɛaba,
+
+Yɛaba,
+Yɛaba,
+Yɛaba,
+Yɛaba,
+Yɛaba,
+Yɛaba/
+@Ensemble
+/Yɛaba,
+@Ensemble Member
+/Cudjoe
+@Ensemble Group 1
+/Cudjoe
+/Cudjoe
+/Cudjoe
+/Cudjoe
+/Cudjoe
+@Ensemble Group 2
+Mogya
+Mogya/
+Mogya/
+Mogya/
+Mogya
+Mogya
+Mogya
+@Ensemble Group 1
+/Cudjoe
+/Cudjoe
+/Cudjoe
+/Cudjoe
+@Ensemble Group 2
+Mogya
+Mogya
+Mogya/
+Mogya/
+Mogya/
+Mogya/
+Mogya/
+@Ensemble Group 1
+/Cudjoe
+/Cudjoe
+/Cudjoe
+/Cudjoe
+@Ensemble Group 2
+Mogya/
+Mogya/
+/Yɛaba,
+@Ensemble Group 1
+Cudjoe
+Cudjoe
+Cudjoe
+Cudjoe
+@Ensemble Group 2
+Asafo,
+Asafo,
+Asafo,/
+Asafo,/
+Asafo/
+Asafo,/
+Asafo,
+Asafo,
+Asafo,
+@Ensemble Group 1
+/Cudjoe
+/Cudjoe
+/Cudjoe
+/Cudjoe`,
+8:`@Cudjo
+Ɛboɔ bɛn na ɛwɔ me mmerɛhyɛ so?
+Ɔhene a ɔyeraee preserve nnipa a wɔwiaa wɔn,
+Ahomegyeɛ nni kɔ nkoam, ahomegyeɛ nni asomdwoeɛ mu,
+Kan no na meyɛ abɔdeɛ a wɔkyere me we, nanso seesei deɛ merekyere m’ankasa me nkorɔfo,
+Boɔ no yɛ sɛn?
+Na nkyirimma a wɔbɛgye atomm,
+wɔ m’asiyɛ dodoɔ ho nso ɛ?
+Boɔ no yɛ sɛn?
+~English translation
+What is the cost of my surrender?
+A lost chief preserve’s stolen people,
+No rest in war,
+No rest in peace,
+Once prey now preys on my own kin,
+What is the cost?
+What of the generations that pay,
+For my decisions?
+What is the cost?`,
+9:`~No lyrics. The Shadows Lament is wordless.`,
+10:`~Traditional Nnwonkoro’s have no time signature until the lead vocalist finishes the introduction of the song.
+@Nanny
+Nea ɔyɛ adwuma no na ɔhome,
+Nea ɔyɛ adwuma no na ɔhome,
+
+Yɛabɛdi agorɔ,
+@Nanny
+Nea ɔyɛ adwuma no na ɔhome,
+~The song moves into tempo, 112 bpm.
+@Council Women
+Yɛabɛdi agorɔ Yɛabɛsere,
+Yɛabɛdi agorɔ /Yɛabɛsere,
+@Nanny
+/We’ve come to play,
+@Council Women
+Yɛabɛsere,
+@Nanny
+We’ve come to play,
+@Lead Council Woman
+Love,
+Does not lose its way home,
+It’s a compass for the lost
+A guide when alone
+Love loves not itself but lays down its own
+Gives all with nothing left and then still gives again
+Love forms one heart in two chests
+@Council Women
+“Odo nyera fie kwan,
+Odo nyera fie kwan”
+~Translates to “Love always finds it’s way home”.
+@Lead Council Woman
+We’ve come to play,
+@Council Women
+Yɛabɛsere,
+@Council Woman 1
+The tree that stands far off is leaned upon so that one cannot fall,
+Isolated so her roots and canopy crown are wide and strong for the refuge of all,
+@Council Women
+In drought,
+@Nanny
+She stands,
+@Council Women
+When wounded
+@Nanny
+She stands,
+@Council Women
+When starved-
+@Nanny
+She will not break,
+her strength found in the lives she saves.
+@Council of Women
+“Adua a ewo akyiri no,
+ystwers no na ysanhwe ase.”
+~Translates to “The tree that stands far off is leaned upon so that one does not fall.” Nanny repeats the proverb intimately to Sekesu, as if imparting the words into her soul.
+@Nanny
+“Adua a ewo akyiri no,
+ystwers no na ysanhwe ase.”
+
+I sacrificed us to lead,
+You sacrificed yourself for me,
+And though there’s wounds I still see,
+Two chests that share the same heartbeat,
+Efra, How I feel for you will never change,
+@Council Women
+Yɛabɛsere,
+@Nanny
+Blood of my blood of my blood of my blood,
+There is strength in your name,
+A leader, a mother to save,
+Not once did you change,
+I honour you,
+Sekesu my sister I honour you,
+@Council Women
+Yɛabɛsere,
+@Nanny
+When the fresh wind blows, it carries the dry leaves away,
+The pain and the hurt of past is gone for friendship now exchanged,
+Forgiveness brings new fruit for seasons yet to be seen,
+Cupid you have arrived my friend, yabah, you are here,
+@Council Women
+Yɛabɛsere,
+@Nanny
+If the rooster finds a loyal peer, they will crow together,
+We have crowed since the day I was birth on your oceans,
+The land, the sky and trees truly your inheritance
+Yet your people taught me its ways,
+The lifeblood of your nation,
+Tahiris you will always be my-.
+@Kishee
+(Nson,
+Nsia,
+Enum,
+Enan
+Mmiensa,
+Mmienu,
+Baako)
+~Kishee enters and Nanny abruptly ends her song at the sight of her.`,
+11:`~Cupid is the lead vocalist of this lament.
+@Ensemble
+Brave warrior,
+Brave Warrior,`
 };
 const icon={play:'<svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z"/></svg>',pause:'<svg viewBox="0 0 24 24"><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -660,6 +1101,14 @@ const players=[...document.querySelectorAll(closed?'.none':'.player')].map(el=>{
   bar.addEventListener('keydown',e=>{if(!a.duration)return;if(e.key==='ArrowRight'){a.currentTime=Math.min(a.currentTime+5,a.duration);e.preventDefault()}if(e.key==='ArrowLeft'){a.currentTime=Math.max(a.currentTime-5,0);e.preventDefault()}});
   return a;
 });
+/* Tabs: one page, a tab per section; the address remembers the open tab (#songs, #map…) */
+const tabs=[...document.querySelectorAll('.tab')];
+const show=(id,focus)=>{const t=tabs.find(x=>x.getAttribute('aria-controls')===id)||tabs[0];
+  tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+  if(focus)t.focus()};
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>{show(t.getAttribute('aria-controls'));history.replaceState(null,'','#'+t.getAttribute('aria-controls'))});
+  t.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();const n=tabs[(i+d+tabs.length)%tabs.length];n.click();n.focus()})});
+show(location.hash.slice(1));
 }
 </script>
 </body>
